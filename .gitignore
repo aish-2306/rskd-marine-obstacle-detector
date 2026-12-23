@@ -1,0 +1,27 @@
+# Dataset & large raw downloads (never commit the full MODD dataset)
+data/
+modd_dataset1.0.zip
+*.zip
+*.tar.gz
+
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Raw training run weights & intermediate caches (we commit logs/metrics + final ONNX model)
+runs/
+*.pt
+!artifacts/models/*.onnx
+
+# Temporary outputs & OS files
+tmp/
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+*.log
