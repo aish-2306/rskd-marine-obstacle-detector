@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RSKD Marine Obstacle Detector</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">RSKD</div>
+      <div>
+        <h1>Marine Obstacle Detector</h1>
+        <p class="subtitle">Unmanned Surface Vehicle Vision · MODD · ONNX Runtime (CPU)</p>
+      </div>
+    </div>
+    <div class="health-pill" id="healthPill">
+      <span class="dot" id="healthDot"></span>
+      <span id="healthText">Checking API...</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel controls-panel">
+      <div class="mode-tabs" role="tablist">
+        <button class="tab active" data-mode="image" id="tabImage" role="tab">Image Detection</button>
+        <button class="tab" data-mode="video" id="tabVideo" role="tab">Video Clip (≤ 20s)</button>
+      </div>
+
+      <div class="dropzone" id="dropzone">
+        <input type="file" id="fileInput" accept="image/*" hidden />
+        <div class="dropzone-icon">⚓</div>
+        <p class="dropzone-title" id="dropzoneTitle">Drop a marine image here, or click to browse</p>
+        <p class="dropzone-hint" id="dropzoneHint">JPG, PNG, BMP, WEBP · Max 20 MB</p>
+        <p class="file-name" id="fileName"></p>
+      </div>
+
+      <div class="samples-bar" id="samplesBar">
+        <span class="samples-label">Try sample:</span>
+        <button class="sample-btn" data-sample="samples/sample_1.jpg" data-type="image">Sample 1 (Open water)</button>
+        <button class="sample-btn" data-sample="samples/sample_2.jpg" data-type="image">Sample 2 (Obstacle)</button>
+        <button class="sample-btn" data-sample="samples/sample_clip.mp4" data-type="video">Sample Clip (~6s)</button>
+      </div>
+
+      <div class="slider-group">
+        <div class="slider-header">
+          <label for="confSlider">Confidence Threshold</label>
+          <span class="slider-value" id="confValue">0.25</span>
+        </div>
+        <input type="range" id="confSlider" min="0.05" max="0.95" step="0.01" value="0.25" />
+        <div class="slider-scale">
+          <span>0.05 (more recall)</span>
+          <span>0.95 (high precision)</span>
+        </div>
+      </div>
+
+      <div class="slider-group hidden" id="strideGroup">
+        <div class="slider-header">
+          <label for="strideSelect">Video Frame Stride</label>
+          <span class="hint-inline">Higher = faster on CPU</span>
+        </div>
+        <select id="strideSelect">
+          <option value="1">Every frame (1)</option>
+          <option value="2" selected>Every 2nd frame (2)</option>
+          <option value="3">Every 3rd frame (3)</option>
+        </select>
+      </div>
+
+      <div class="actions">
+        <button class="btn-primary" id="runBtn" disabled>Run Detection</button>
+        <button class="btn-secondary" id="clearBtn">Clear</button>
+      </div>
+
+      <div class="error-box hidden" id="errorBox" role="alert"></div>
+    </section>
+
+    <section class="panel result-panel">
+      <div class="result-header">
+        <h2>Detection Output</h2>
+        <div class="metrics-strip" id="metricsStrip">
+          <span class="metric">Boxes: <strong id="metricCount">—</strong></span>
+          <span class="metric">Latency: <strong id="metricLatency">—</strong></span>
+          <span class="metric">Model: <strong id="metricModel">—</strong></span>
+        </div>
+      </div>
+
+      <div class="viewer" id="viewer">
+        <div class="placeholder" id="placeholder">
+          Upload an image or video clip (or pick a sample) and click <strong>Run Detection</strong>.
+        </div>
+        <canvas id="overlayCanvas" class="hidden"></canvas>
+        <video id="resultVideo" class="hidden" controls playsinline></video>
+        <div class="loading-overlay hidden" id="loadingOverlay">
+          <div class="spinner"></div>
+          <p id="loadingText">Running ONNX inference on CPU...</p>
+        </div>
+      </div>
+
+      <div class="view-toggles hidden" id="viewToggles">
+        <label class="toggle">
+          <input type="checkbox" id="showServerImg" />
+          <span>Show server-annotated PNG</span>
+        </label>
+        <a class="download-link" id="downloadLink" download="annotated_result">Download Annotated Copy</a>
+      </div>
+
+      <details class="json-drawer" open>
+        <summary>Detection JSON (<span id="jsonCount">0</span> boxes)</summary>
+        <pre id="jsonOutput">[]</pre>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>RSKD Labs Take-Home Task CV-1 · Served behind Nginx gateway at a single address</span>
+    <a href="/docs" target="_blank" rel="noopener">OpenAPI Docs ↗</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
