@@ -1,0 +1,32 @@
+{
+  "environment": {
+    "cpu_name": "12th Gen Intel(R) Core(TM) i5-12500H",
+    "logical_cores": 16,
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.6",
+    "imgsz": 640,
+    "eval_conf_for_ap": 0.01,
+    "operating_conf": 0.25,
+    "nms_iou": 0.45,
+    "timing_note": "Mean wall-clock CPU inference time per 640x480 frame (preprocess + forward + postprocess), after 5 warmup frames."
+  },
+  "rows": [
+    {
+      "model": "COCO baseline, no training",
+      "split": "B (whole sequences)",
+      "mAP50": 0.1246,
+      "precision_at_conf": 0.2345,
+      "recall_at_conf": 0.2143,
+      "f1_at_conf": 0.2239,
+      "tp_at_conf": 87,
+      "fp_at_conf": 284,
+      "fn_at_conf": 319,
+      "total_gt": 406,
+      "total_preds": 2309,
+      "ms_per_frame_mean": 135.33,
+      "ms_per_frame_median": 114.91,
+      "ms_per_frame_p95": 238.95,
+      "num_test_images": 272
+    }
+  ]
+}
