@@ -1,0 +1,15 @@
+{
+  "split": "b",
+  "model_arch": "yolo11n.pt",
+  "device_used": "0",
+  "epochs_requested": 40,
+  "imgsz": 640,
+  "batch": 16,
+  "seed": 42,
+  "training_minutes": 9.77,
+  "best_pt": "C:\\Users\\vaish\\OneDrive\\Desktop\\projects\\RSKD_CV_Vaishnavi\\runs\\detect\\modd_split_b\\weights\\best.pt",
+  "val_map50": 0.1438,
+  "val_map50_95": 0.0739,
+  "val_precision": 0.202,
+  "val_recall": 0.1524
+}
