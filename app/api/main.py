@@ -30,6 +30,7 @@ MODEL_NAME = os.getenv("MODEL_NAME", "modd-yolo11n-split-b")
 MODEL_VERSION = os.getenv("MODEL_VERSION", "1.0.0")
 DEFAULT_CONF = float(os.getenv("DEFAULT_CONF", "0.25"))
 IOU_THRESHOLD = float(os.getenv("IOU_THRESHOLD", "0.45"))
+ORT_INTRA_OP_THREADS = int(os.getenv("ORT_INTRA_OP_THREADS", str(min(8, os.cpu_count() or 1))))
 MAX_VIDEO_SECONDS = 20.0
 MAX_IMAGE_BYTES = 20 * 1024 * 1024   # 20 MB
 MAX_VIDEO_BYTES = 100 * 1024 * 1024  # 100 MB
@@ -57,6 +58,7 @@ async def lifespan(_: FastAPI):
             model_path=MODEL_PATH,
             iou_threshold=IOU_THRESHOLD,
             default_conf=DEFAULT_CONF,
+            intra_op_threads=ORT_INTRA_OP_THREADS,
             model_name=MODEL_NAME,
             model_version=MODEL_VERSION,
         )

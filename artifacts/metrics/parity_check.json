@@ -1,0 +1,141 @@
+{
+  "onnx_model": "artifacts\\models\\modd_split_b.onnx",
+  "onnx_size_mb": 10.17,
+  "images_checked": 20,
+  "conf_threshold": 0.25,
+  "iou_threshold": 0.45,
+  "pt_boxes_total": 11,
+  "onnx_boxes_total": 6,
+  "matched_boxes": 5,
+  "match_rate": 0.4545,
+  "mean_iou": 0.9481,
+  "mean_abs_score_diff": 0.07443,
+  "max_abs_score_diff": 0.13945,
+  "per_image": [
+    {
+      "image": "kope81-00-00000560-00001080_00000560L.jpg",
+      "pt_count": 0,
+      "onnx_count": 0,
+      "mean_matched_iou": null
+    },
+    {
+      "image": "kope81-00-00000560-00001080_00000612L.jpg",
+      "pt_count": 0,
+      "onnx_count": 0,
+      "mean_matched_iou": null
+    },
+    {
+      "image": "kope81-00-00000560-00001080_00000664L.jpg",
+      "pt_count": 0,
+      "onnx_count": 0,
+      "mean_matched_iou": null
+    },
+    {
+      "image": "kope81-00-00000560-00001080_00000716L.jpg",
+      "pt_count": 0,
+      "onnx_count": 0,
+      "mean_matched_iou": null
+    },
+    {
+      "image": "kope81-00-00000560-00001080_00000768L.jpg",
+      "pt_count": 0,
+      "onnx_count": 0,
+      "mean_matched_iou": null
+    },
+    {
+      "image": "kope81-00-00000560-00001080_00000820L.jpg",
+      "pt_count": 0,
+      "onnx_count": 0,
+      "mean_matched_iou": null
+    },
+    {
+      "image": "kope81-00-00000560-00001080_00000872L.jpg",
+      "pt_count": 0,
+      "onnx_count": 0,
+      "mean_matched_iou": null
+    },
+    {
+      "image": "kope81-00-00000560-00001080_00000924L.jpg",
+      "pt_count": 0,
+      "onnx_count": 0,
+      "mean_matched_iou": null
+    },
+    {
+      "image": "kope81-00-00000560-00001080_00000976L.jpg",
+      "pt_count": 0,
+      "onnx_count": 0,
+      "mean_matched_iou": null
+    },
+    {
+      "image": "kope81-00-00000560-00001080_00001028L.jpg",
+      "pt_count": 0,
+      "onnx_count": 0,
+      "mean_matched_iou": null
+    },
+    {
+      "image": "kope81-00-00000560-00001080_00001080L.jpg",
+      "pt_count": 0,
+      "onnx_count": 0,
+      "mean_matched_iou": null
+    },
+    {
+      "image": "kope81-00-00021520-00022080_00021568L.jpg",
+      "pt_count": 0,
+      "onnx_count": 0,
+      "mean_matched_iou": null
+    },
+    {
+      "image": "kope81-00-00021520-00022080_00021620L.jpg",
+      "pt_count": 1,
+      "onnx_count": 0,
+      "mean_matched_iou": null
+    },
+    {
+      "image": "kope81-00-00021520-00022080_00021672L.jpg",
+      "pt_count": 3,
+      "onnx_count": 1,
+      "mean_matched_iou": 0.9041
+    },
+    {
+      "image": "kope81-00-00021520-00022080_00021724L.jpg",
+      "pt_count": 1,
+      "onnx_count": 1,
+      "mean_matched_iou": 0.9783
+    },
+    {
+      "image": "kope81-00-00021520-00022080_00021776L.jpg",
+      "pt_count": 2,
+      "onnx_count": 1,
+      "mean_matched_iou": 0.9436
+    },
+    {
+      "image": "kope81-00-00021520-00022080_00021828L.jpg",
+      "pt_count": 2,
+      "onnx_count": 2,
+      "mean_matched_iou": 0.9695
+    },
+    {
+      "image": "kope81-00-00021520-00022080_00021880L.jpg",
+      "pt_count": 2,
+      "onnx_count": 1,
+      "mean_matched_iou": 0.9451
+    },
+    {
+      "image": "kope81-00-00021520-00022080_00021932L.jpg",
+      "pt_count": 0,
+      "onnx_count": 0,
+      "mean_matched_iou": null
+    },
+    {
+      "image": "kope81-00-00021520-00022080_00021984L.jpg",
+      "pt_count": 0,
+      "onnx_count": 0,
+      "mean_matched_iou": null
+    }
+  ],
+  "raw_tensor_parity_identical_640x640": {
+    "max_abs_diff": 0.00226,
+    "mean_abs_diff": 4.2e-05,
+    "note": "Earlier 11 vs 6 box diff was caused by Ultralytics default rectangular (480x640) letterbox vs static square (640x640) ONNX input."
+  }
+}
