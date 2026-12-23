@@ -1,0 +1,199 @@
+{
+  "dataset_source": "MODD2 (https://box.vicos.si/borja/modd2_dataset/) \u2014 used because vision.fe.uni-lj.si (MODD v1.0) timed out",
+  "box_format_verified": "[x, y, w, h] top-left + width/height in MATLAB 1278x958 coords",
+  "total_sequences": 12,
+  "total_frames_sampled": 1691,
+  "positive_frames": 1462,
+  "negative_frames": 229,
+  "corrupt_images_skipped": 0,
+  "total_raw_boxes": 4313,
+  "total_boxes_kept_at_640x480": 4242,
+  "dropped_sub_2px_boxes": 71,
+  "min_side_px_filter": 2.0,
+  "native_box_area_px": {
+    "min": 9.1,
+    "p10": 33.9,
+    "median": 260.1,
+    "mean": 11267.3,
+    "p90": 5642.4,
+    "max": 405768.0
+  },
+  "resized_640x480_box_area_px": {
+    "min": 4.4,
+    "p10": 9.2,
+    "median": 67.7,
+    "mean": 2874.4,
+    "p90": 1445.4,
+    "max": 101812.9,
+    "frac_under_16x16": 0.73,
+    "frac_under_32x32": 0.868
+  },
+  "sequences": {
+    "kope67-00-00004500-00005050": {
+      "outing": "kope67",
+      "frames": 138,
+      "positive_frames": 112,
+      "negative_frames": 26,
+      "boxes_640": 447,
+      "dropped_sub2px": 15,
+      "native_resolution": [
+        1278,
+        958
+      ]
+    },
+    "kope67-00-00061851-00062671": {
+      "outing": "kope67",
+      "frames": 206,
+      "positive_frames": 205,
+      "negative_frames": 1,
+      "boxes_640": 1409,
+      "dropped_sub2px": 53,
+      "native_resolution": [
+        1278,
+        958
+      ]
+    },
+    "kope67-00-00062671-00063461": {
+      "outing": "kope67",
+      "frames": 198,
+      "positive_frames": 197,
+      "negative_frames": 1,
+      "boxes_640": 850,
+      "dropped_sub2px": 0,
+      "native_resolution": [
+        1278,
+        958
+      ]
+    },
+    "kope67-00-00067272-00067942": {
+      "outing": "kope67",
+      "frames": 168,
+      "positive_frames": 167,
+      "negative_frames": 1,
+      "boxes_640": 353,
+      "dropped_sub2px": 2,
+      "native_resolution": [
+        1278,
+        958
+      ]
+    },
+    "kope71-01-00011520-00011800": {
+      "outing": "kope71",
+      "frames": 71,
+      "positive_frames": 54,
+      "negative_frames": 17,
+      "boxes_640": 55,
+      "dropped_sub2px": 0,
+      "native_resolution": [
+        1278,
+        958
+      ]
+    },
+    "kope71-01-00017650-00017825": {
+      "outing": "kope71",
+      "frames": 44,
+      "positive_frames": 44,
+      "negative_frames": 0,
+      "boxes_640": 99,
+      "dropped_sub2px": 0,
+      "native_resolution": [
+        1278,
+        958
+      ]
+    },
+    "kope75-00-00013780-00014195": {
+      "outing": "kope75",
+      "frames": 104,
+      "positive_frames": 103,
+      "negative_frames": 1,
+      "boxes_640": 138,
+      "dropped_sub2px": 0,
+      "native_resolution": [
+        1278,
+        958
+      ]
+    },
+    "kope75-00-00021500-00022160": {
+      "outing": "kope75",
+      "frames": 166,
+      "positive_frames": 155,
+      "negative_frames": 11,
+      "boxes_640": 177,
+      "dropped_sub2px": 1,
+      "native_resolution": [
+        1278,
+        958
+      ]
+    },
+    "kope81-00-00000560-00001080": {
+      "outing": "kope81",
+      "frames": 131,
+      "positive_frames": 107,
+      "negative_frames": 24,
+      "boxes_640": 117,
+      "dropped_sub2px": 0,
+      "native_resolution": [
+        1278,
+        958
+      ]
+    },
+    "kope81-00-00021520-00022080": {
+      "outing": "kope81",
+      "frames": 141,
+      "positive_frames": 134,
+      "negative_frames": 7,
+      "boxes_640": 289,
+      "dropped_sub2px": 0,
+      "native_resolution": [
+        1278,
+        958
+      ]
+    },
+    "kope82-00-00011177-00011797": {
+      "outing": "kope82",
+      "frames": 156,
+      "positive_frames": 111,
+      "negative_frames": 45,
+      "boxes_640": 216,
+      "dropped_sub2px": 0,
+      "native_resolution": [
+        1278,
+        958
+      ]
+    },
+    "kope82-00-00012030-00012700": {
+      "outing": "kope82",
+      "frames": 168,
+      "positive_frames": 73,
+      "negative_frames": 95,
+      "boxes_640": 92,
+      "dropped_sub2px": 0,
+      "native_resolution": [
+        1278,
+        958
+      ]
+    }
+  },
+  "inspected_20_frames": [
+    "kope81-00-00021520-00022080/00021852L (boxes=2, raw=2)",
+    "kope67-00-00061851-00062671/00062211L (boxes=6, raw=6)",
+    "kope67-00-00004500-00005050/00004704L (boxes=4, raw=4)",
+    "kope82-00-00011177-00011797/00011781L (boxes=2, raw=2)",
+    "kope67-00-00067272-00067942/00067356L (boxes=2, raw=2)",
+    "kope67-00-00062671-00063461/00063299L (boxes=3, raw=3)",
+    "kope67-00-00062671-00063461/00063123L (boxes=4, raw=4)",
+    "kope67-00-00061851-00062671/00062439L (boxes=10, raw=10)",
+    "kope82-00-00011177-00011797/00011741L (boxes=3, raw=3)",
+    "kope67-00-00061851-00062671/00062135L (boxes=7, raw=7)",
+    "kope82-00-00011177-00011797/00011249L (boxes=2, raw=2)",
+    "kope82-00-00011177-00011797/00011773L (boxes=2, raw=2)",
+    "kope81-00-00000560-00001080/00000644L (boxes=1, raw=1)",
+    "kope67-00-00061851-00062671/00062011L (boxes=7, raw=7)",
+    "kope81-00-00000560-00001080/00001016L (boxes=1, raw=1)",
+    "kope75-00-00013780-00014195/00013936L (boxes=2, raw=2)",
+    "kope67-00-00004500-00005050/00004760L (boxes=3, raw=3)",
+    "kope67-00-00004500-00005050/00004744L (boxes=3, raw=3)",
+    "kope67-00-00061851-00062671/00062063L (boxes=7, raw=7)",
+    "kope67-00-00062671-00063461/00063083L (boxes=5, raw=5)"
+  ]
+}
