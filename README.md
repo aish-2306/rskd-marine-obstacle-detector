@@ -7,7 +7,7 @@ A CPU-only unmanned boat obstacle detector trained on **MODD2** (12 left-camera 
 ## Quick Start (One Command)
 
 ```bash
-git clone <your-repo-url>
+git clone https://www.github.com/aish-2306/rskd-marine-obstacle-detector
 cd RSKD_CV_Vaishnavi
 docker compose up --build
 ```
