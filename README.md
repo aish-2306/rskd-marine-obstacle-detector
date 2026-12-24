@@ -7,8 +7,8 @@ A CPU-only unmanned boat obstacle detector trained on **MODD2** (12 left-camera 
 ## Quick Start (One Command)
 
 ```bash
-git clone https://www.github.com/aish-2306/rskd-marine-obstacle-detector
-cd RSKD_CV_Vaishnavi
+git clone https://github.com/aish-2306/rskd-marine-obstacle-detector.git
+cd rskd-marine-obstacle-detector
 docker compose up --build
 ```
 
@@ -86,6 +86,8 @@ Inspecting 20 random frames before training revealed four real issues:
 - `docs/` — `SCALING_ANSWERS.md` (5 answers ≤ 200 words), `VIDEO_SCRIPT.md`
 - `tests/test_api.py` — Run with `.venv\Scripts\python.exe -m pytest tests/test_api.py -v` (8/8 passed)
 
+
+*Docker verification:* Verified from a fresh clone using `docker compose up --build` inside GitHub Codespaces (`api`: 348 MB compressed / 1.31 GB unpacked with no PyTorch, `web`: 22.4 MB, `nginx:1.27-alpine`: 21.9 MB). `/health`, `/`, and `/detect` passed through Nginx on port `8080`.
 
 ## AI Usage & Credits
 
