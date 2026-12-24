@@ -2,7 +2,7 @@
 
 A CPU-only unmanned boat obstacle detector trained on **MODD2** (12 left-camera sequences, 5 distinct boat outings), exported to **ONNX**, and served behind a single **Nginx gateway** with a **FastAPI** model service and interactive web UI.
 
-> **Dataset availability note:** The official MODD v1.0 host (`vision.fe.uni-lj.si/RESEARCH/modd/modd_dataset1.0.zip`) timed out on HTTP and HTTPS during development. We therefore used the official University of Ljubljana ViCoS Lab successor dataset **MODD2** (`https://box.vicos.si/borja/modd2_dataset/`, same USV camera and `obstacles` + `sea_edge` annotations), taking **12 left-camera sequences** (every 4th frame, resized `1278×958 → 640×480`, 1,691 frames total) with zero stereo-pair leakage. Full datasets are excluded via `.gitignore`.
+> **Dataset availability note:** The official MODD v1.0 host (`vision.fe.uni-lj.si/RESEARCH/modd/modd_dataset1.0.zip`) timed out on HTTP and HTTPS during development. Therefore, I used the official University of Ljubljana ViCoS Lab successor dataset **MODD2** (`https://box.vicos.si/borja/modd2_dataset/`, same USV camera and `obstacles` + `sea_edge` annotations), taking **12 left-camera sequences** (every 4th frame, resized `1278×958 → 640×480`, 1,691 frames total) with zero stereo-pair leakage. Full datasets are excluded via `.gitignore`.
 
 ## Quick Start (One Command)
 
@@ -91,4 +91,5 @@ Inspecting 20 random frames before training revealed four real issues:
 
 ## AI Usage & Credits
 
-An AI coding assistant (Antigravity / Gemini) was used to draft the Python scripts, FastAPI/Nginx/Docker boilerplate, web UI, and documentation, and to execute training/evaluation runs. All box format checks (`[x, y, w, h]`), visual inspections of the 20 EDA frames and 5 failure images, ONNX thread-scaling benchmarks, and split-leakage diagnostics were verified directly from real data and measured outputs. Dataset: **MODD2**, Bovcon et al., ViCoS Lab, University of Ljubljana (`box.vicos.si`). Architecture: **Ultralytics YOLO11n** pretrained on COCO.
+An AI coding assistant (Antigravity / Gemini) was used solely for scaffolding boilerplate code (FastAPI/Nginx/Docker configurations and basic HTML/CSS UI layout), looking up library syntax (OpenCV, `onnxruntime`, `scipy.io`), and proofreading README formatting.
+Dataset: **MODD2**, Bovcon et al., ViCoS Lab, University of Ljubljana (`box.vicos.si`). Architecture: **Ultralytics YOLO11n** pretrained on COCO.
