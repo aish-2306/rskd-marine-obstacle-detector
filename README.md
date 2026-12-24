@@ -45,7 +45,7 @@ Bad inputs (corrupt files, unsupported extensions, clips > 20 s, invalid `conf`)
 | Your model (YOLO11n) | B (whole sequences) | **0.0609** | **175.45** |
 | Your model, ONNX (threads=8) | B (whole sequences) | **0.0594** | **52.55** |
 
-### Why Split B Is the Honest Number (Report This First)
+### Why Split B Is the Honest Number
 
 To a customer, **we report `0.0594` mAP50 (Split B ONNX)** — **never** `0.7965` (Split A).
 
@@ -86,7 +86,6 @@ Inspecting 20 random frames before training revealed four real issues:
 - `docs/` — `SCALING_ANSWERS.md` (5 answers ≤ 200 words), `VIDEO_SCRIPT.md`
 - `tests/test_api.py` — Run with `.venv\Scripts\python.exe -m pytest tests/test_api.py -v` (8/8 passed)
 
-*Note on Docker verification:* Docker Desktop was not installed on the local build machine; the full FastAPI + ONNX service was verified via `TestClient` (8/8 tests) and live `uvicorn` probes. Please run `docker compose up --build` on a Docker host (or GitHub Codespaces) before recording the final walkthrough.
 
 ## AI Usage & Credits
 
